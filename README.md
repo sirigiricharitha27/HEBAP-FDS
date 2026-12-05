@@ -62,12 +62,11 @@ Then open the local address printed by Flask in your browser.
 
 ## Authors and affiliation
 
-- Dhivya Mohan
-- Sirigiri Charitha
-- Dr. G. Sujatha (project/research guidance, as listed in the manuscript)
+- **Sirigiri Charitha**
+- **Dhivya Mohan**
+- **Dr. G. Sujatha** (Project/Research Guide)
 
 Department of Networking and Communications, College of Engineering and Technology, SRM Institute of Science and Technology, Kattankulathur, Tamil Nadu, India.
-
 ## Research publication
 
 **Paper:** “HEBAP-FDS: A Hybrid Explainable Behavioral-Aware Privacy-Preserving Fraud Detection System”
